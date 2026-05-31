@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King of Durian (ราชาทุเรียน) | ร้านค้าทุเรียนพรีเมียมออนไลน์</title>
+  <meta name="description" content="สัมผัสประสบการณ์ทุเรียนพรีเมียมจากสวนที่ดีที่สุด บริการสั่งซื้อออนไลน์ คัดสรรพิเศษ เลือกระดับความสุกได้ พร้อมจัดส่งด่วนทั่วประเทศ">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <i class="fa-solid fa-crown text-gold"></i>
+        <span>DURIAN<span class="text-gold">ROYALE</span></span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#" class="nav-link">หน้าแรก</a></li>
+        <li><a href="#catalog" class="nav-link">เลือกซื้อทุเรียน</a></li>
+        <li><a href="#quiz" class="nav-link">ค้นหาพันธุ์ที่ใช่</a></li>
+        <li><a href="#knowledge" class="nav-link">สาระเรื่องทุเรียน</a></li>
+        <li><a href="#reviews" class="nav-link">รีวิวจากลูกค้า</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="cart-toggle-btn" class="cart-icon-btn" aria-label="ดูตะกร้าสินค้า">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cart-badge-count" class="cart-badge">0</span>
+        </button>
+        <a href="#catalog" class="btn-primary" style="padding: 8px 20px; font-size: 0.85rem; display: none;">สั่งซื้อเลย</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section id="hero" class="hero">
+      <div class="hero-background">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-tagline">
+            <i class="fa-solid fa-medal"></i> ทุเรียนเกรดส่งออก คัดสรรทีละผล
+          </div>
+          <h1 class="hero-title">
+            สัมผัสรสชาติอันสมบูรณ์แบบของ <span class="text-gold">ราชาแห่งผลไม้</span>
+          </h1>
+          <p class="hero-description">
+            ยินดีต้อนรับสู่แหล่งรวมทุเรียนเกรดพรีเมียมจากสวนที่ดีที่สุดในไทย คัดสรรความอร่อยเฉพาะเนื้อล้วนเกรด A+ คุณภาพมาตรฐานส่งออก สด ใหม่ พร้อมส่งตรงถึงหน้าบ้านคุณ
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn-primary">
+              <i class="fa-solid fa-store"></i> เลือกซื้อทุเรียน
+            </a>
+            <a href="#quiz" class="btn-secondary">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> ค้นหาพันธุ์ที่ใช่คุณ
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">รับประกันความอร่อย</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">5+</span>
+              <span class="stat-label">สายพันธุ์พรีเมียม</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">24 ชม.</span>
+              <span class="stat-label">จัดส่งควบคุมอุณหภูมิ</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image-container">
+          <div class="hero-image-wrapper">
+            <img src="assets/images/monthong.png" alt="ทุเรียนหมอนทองพรีเมียม" class="hero-image">
+          </div>
+          <div class="hero-badge-card bg-glass">
+            <div class="hero-badge-icon">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div class="hero-badge-text">
+              <h4>ส่งฟรีด่วนพิเศษ!</h4>
+              <p>เมื่อสั่งซื้อครบ 2,500 บาท</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         QUIZ SECTION: DURIAN MATCH
+         ========================================================================== -->
+    <section id="quiz" class="quiz-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">แบบทดสอบสนุกๆ</span>
+          <h2 class="section-title">Durian Match Quiz 🧠🍈</h2>
+          <p style="max-width: 600px; text-align: center; opacity: 0.8; margin-top: 10px;">
+            สับสนใช่ไหมว่าจะเลือกทุเรียนพันธุ์ไหนดี? ตอบคำถามสั้นๆ 4 ข้อ เพื่อให้ระบบ AI แนะนำทุเรียนที่เหมาะกับรสนิยมและความชอบของคุณมากที่สุด!
+          </p>
+        </div>
+
+        <div id="quiz-container-box" class="quiz-container bg-glass">
+          <!-- Intro View -->
+          <div id="quiz-intro-view" class="quiz-intro">
+            <div class="quiz-icon">🍈✨</div>
+            <h3>ค้นหารสชาติทุเรียนที่ใช่สำหรับคุณ</h3>
+            <p style="opacity: 0.8; max-width: 500px;">
+              เราจะช่วยวิเคราะห์จากเนื้อสัมผัส ความหวาน และกลิ่นทุเรียนที่คุณโปรดปราน เพื่อค้นหาทุเรียนเนื้อดีที่ถูกปากคุณมากที่สุด
+            </p>
+            <button id="start-quiz-btn" class="btn-primary" style="margin-top: 16px;">
+              <i class="fa-solid fa-play"></i> เริ่มต้นทำแบบทดสอบ
+            </button>
+          </div>
+
+          <!-- Question 1 -->
+          <div id="q-1" class="quiz-card">
+            <div class="quiz-progress">
+              <div class="progress-bar"><div class="progress-fill" style="width: 25%"></div></div>
+              <span class="progress-text">1 จาก 4</span>
+            </div>
+            <h3 class="quiz-question">1. คุณชอบเนื้อสัมผัสของทุเรียนแบบไหนมากที่สุด?</h3>
+            <div class="quiz-options">
+              <button class="option-btn" data-question="1" data-value="crispy">
+                <span class="option-title">กรอบนอกนุ่มใน (Crispy & Soft)</span>
+                <span class="option-desc">เคี้ยวมัน ด้านนอกตึง ด้านในนุ่มเนียน</span>
+              </button>
+              <button class="option-btn" data-question="1" data-value="creamy">
+                <span class="option-title">นุ่มครีมละมุน (Creamy & Smooth)</span>
+                <span class="option-desc">นุ่มหนึบ ละลายในปาก ไม่มีเสี้ยน</span>
+              </button>
+              <button class="option-btn" data-question="1" data-value="dry">
+                <span class="option-title">แห้งเหนียว นุ่มละเอียด (Dry & Thick)</span>
+                <span class="option-desc">เนื้อเนียนละเอียด แห้ง ไม่แฉะติดมือ</span>
+              </button>
+              <button class="option-btn" data-question="1" data-value="soft">
+                <span class="option-title">นุ่มเหลว เข้มข้น (Rich & Soft)</span>
+                <span class="option-desc">เนื้อนุ่มมาก กลิ่นชัดเจน รสสัมผัสจัดจ้าน</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Question 2 -->
+          <div id="q-2" class="quiz-card">
+            <div class="quiz-progress">
+              <div class="progress-bar"><div class="progress-fill" style="width: 50%"></div></div>
+              <span class="progress-text">2 จาก 4</span>
+            </div>
+            <h3 class="quiz-question">2. ระดับความหวานที่คุณโปรดปรานคือระดับใด?</h3>
+            <div class="quiz-options">
+              <button class="option-btn" data-question="2" data-value="moderate">
+                <span class="option-title">หวานกำลังดี (Moderate Sweet)</span>
+                <span class="option-desc">หวานนวลๆ ทานได้เรื่อยๆ ไม่เลี่ยน</span>
+              </button>
+              <button class="option-btn" data-question="2" data-value="rich">
+                <span class="option-title">หวานมันเข้มข้น (Sweet & Creamy)</span>
+                <span class="option-desc">หวานฉ่ำ ผสานความมันเข้มข้นอย่างลงตัว</span>
+              </button>
+              <button class="option-btn" data-question="2" data-value="bitter">
+                <span class="option-title">หวานอมขมปลาย (Bitter Sweet)</span>
+                <span class="option-desc">รสชาติลุ่มลึก มีรสขมจางๆ ปลายลิ้นตามสไตล์ทุเรียนป่า</span>
+              </button>
+              <button class="option-btn" data-question="2" data-value="extreme">
+                <span class="option-title">หวานจัดจ้านสะใจ (Intensely Sweet)</span>
+                <span class="option-desc">หวานแหลมจัดจ้าน กลิ่นขึ้นจมูก ชัดเจน</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Question 3 -->
+          <div id="q-3" class="quiz-card">
+            <div class="quiz-progress">
+              <div class="progress-bar"><div class="progress-fill" style="width: 75%"></div></div>
+              <span class="progress-text">3 จาก 4</span>
+            </div>
+            <h3 class="quiz-question">3. เรื่องของ "กลิ่น" ทุเรียน คุณมีความคิดเห็นอย่างไร?</h3>
+            <div class="quiz-options">
+              <button class="option-btn" data-question="3" data-value="mild">
+                <span class="option-title">กลิ่นอ่อนๆ หอมสุภาพ (Mild Aroma)</span>
+                <span class="option-desc">กลิ่นไม่แรง คนหัดทานหรือชาวต่างชาติชอบ</span>
+              </button>
+              <button class="option-btn" data-question="3" data-value="medium">
+                <span class="option-title">หอมละมุนกำลังดี (Classic Aroma)</span>
+                <span class="option-desc">กลิ่นหอมทุเรียนคลาสสิก ดึงดูดใจ</span>
+              </button>
+              <button class="option-btn" data-question="3" data-value="strong">
+                <span class="option-title">หอมแรง หอมชัดเจน (Strong Aroma)</span>
+                <span class="option-desc">กลิ่นเอกลักษณ์ชัดเจน หอมตลบอบอวล</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Question 4 -->
+          <div id="q-4" class="quiz-card">
+            <div class="quiz-progress">
+              <div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div>
+              <span class="progress-text">4 จาก 4</span>
+            </div>
+            <h3 class="quiz-question">4. คุณให้ความสำคัญกับปัจจัยใดมากที่สุดในการซื้อทุเรียน?</h3>
+            <div class="quiz-options">
+              <button class="option-btn" data-question="4" data-value="popular">
+                <span class="option-title">ยอดนิยม หาซื้อง่าย คุ้มราคา (Popular & Value)</span>
+                <span class="option-desc">เน้นแชร์ทานในครอบครัว อร่อยมาตรฐาน</span>
+              </button>
+              <button class="option-btn" data-question="4" data-value="unique">
+                <span class="option-title">เอกลักษณ์เฉพาะตัว สีสันสวยงาม (Unique & Colorful)</span>
+                <span class="option-desc">ชอบทุเรียนเนื้อสีสวย รสชาติมีสไตล์ชัดเจน</span>
+              </button>
+              <button class="option-btn" data-question="4" data-value="luxury">
+                <span class="option-title">พรีเมียม หายาก คุณภาพสูงสุด (Rare Luxury)</span>
+                <span class="option-desc">สายพันธุ์ระดับท็อป หายาก เพื่อสัมผัสที่สุดของราชาทุเรียน</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Result View -->
+          <div id="quiz-result-view" class="quiz-result">
+            <div class="result-tag">ผลลัพธ์แบบทดสอบของคุณ</div>
+            <h3 class="result-title">สายพันธุ์ทุเรียนที่เหมาะกับคุณคือ...</h3>
+            
+            <div class="result-card">
+              <img id="result-durian-img" src="assets/images/monthong.png" alt="Recommended Durian" class="result-image">
+              <div class="result-details">
+                <h3 id="result-durian-name">ทุเรียนหมอนทอง</h3>
+                <p id="result-durian-desc">
+                  ราชาแห่งทุเรียนไทย ด้วยเนื้อที่หนา เมล็ดลีบ รสชาติหวานมันกำลังดี กลิ่นไม่แรงเกินไป ตอบโจทย์ความอร่อยในแบบคลาสสิกสำหรับทุกคน
+                </p>
+                <div style="font-size: 0.85rem; color: var(--color-gold-light); font-weight: 500;">
+                  เหมาะสมกับคุณถึง 98%
+                </div>
+              </div>
+            </div>
+
+            <div class="result-actions">
+              <button id="buy-recommended-btn" class="btn-primary">
+                <i class="fa-solid fa-cart-shopping"></i> สั่งซื้อสายพันธุ์นี้เลย
+              </button>
+              <button id="restart-quiz-btn" class="btn-secondary">
+                <i class="fa-solid fa-rotate-left"></i> ทำแบบทดสอบอีกครั้ง
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PRODUCT CATALOG SECTION
+         ========================================================================== -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">สดใหม่จากสวนเกรด A+</span>
+          <h2 class="section-title">สุดยอดสายพันธุ์ทุเรียนพรีเมียม 👑</h2>
+          <p style="max-width: 600px; text-align: center; opacity: 0.8; margin-top: 10px;">
+            เลือกสรรทุเรียนคุณภาพพรีเมียม คัดเกรดเนื้อเน้นๆ คุณสามารถเลือกระดับความสุกและขนาดน้ำหนักที่ต้องการ เพื่อรสชาติที่ตรงใจที่สุด
+          </p>
+        </div>
+
+        <!-- Filter and Sort Bar -->
+        <div class="filter-bar bg-glass">
+          <div class="filter-controls">
+            <span class="filter-label"><i class="fa-solid fa-sliders"></i> คัดกรอง:</span>
+            <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+            <button class="filter-btn" data-filter="sweet-moderate">หวานพอดี</button>
+            <button class="filter-btn" data-filter="sweet-high">หวานฉ่ำ</button>
+            <button class="filter-btn" data-filter="texture-firm">เนื้อแห้ง/กรอบ</button>
+            <button class="filter-btn" data-filter="texture-creamy">เนื้อละเอียด/ครีมมี่</button>
+          </div>
+          
+          <select id="catalog-sort" class="sort-select">
+            <option value="default">จัดเรียงตามเริ่มต้น</option>
+            <option value="price-asc">ราคา: ต่ำสุด - สูงสุด</option>
+            <option value="price-desc">ราคา: สูงสุด - ต่ำสุด</option>
+            <option value="rating-desc">คะแนนรีวิว: สูงสุด</option>
+          </select>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div id="product-grid-container" class="product-grid">
+          <!-- Dynamic products injected here by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         DURIAN KNOWLEDGE BASE
+         ========================================================================== -->
+    <section id="knowledge" class="knowledge-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">สาระน่ารู้เรื่องทุเรียน</span>
+          <h2 class="section-title">Durian Masterclass 🎓</h2>
+          <p style="max-width: 600px; text-align: center; opacity: 0.8; margin-top: 10px;">
+            เคล็ดลับน่ารู้สำหรับคนรักทุเรียน วิธีการเลือกทุเรียน การบ่ม และคุณประโยชน์ดีๆ ที่คุณอาจจะยังไม่รู้
+          </p>
+        </div>
+
+        <div class="knowledge-grid">
+          <!-- Card 1 -->
+          <article class="blog-card bg-glass">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=600&q=80" alt="ทุเรียนที่สุกแล้ว">
+              <span class="blog-badge">การเลือกซื้อ</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">วิธีดูทุเรียนสุกระดับโปร เคาะอย่างไรให้เจอเนื้อฟินๆ</h3>
+              <p class="blog-desc">
+                การเลือกทุเรียนให้ได้ความสุกที่พอดีเป็นศิลปะอย่างหนึ่ง! เรียนรู้เทคนิคการสังเกตหนามทุเรียน ขั้วผล สังเกตรอยแยก และเสียงเคาะที่จะช่วยให้คุณได้รับเนื้อทุเรียนที่ตรงใจ ไม่ดิบและไม่เละเกินไป
+              </p>
+              <a href="#" class="blog-link">อ่านเพิ่มเติม <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="blog-card bg-glass">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80" alt="ทุเรียนปอกเสร็จแล้ว">
+              <span class="blog-badge">ประโยชน์สุขภาพ</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">คุณค่าทางโภชนาการของทุเรียน ราชาแห่งประโยชน์ที่ซ่อนอยู่</h3>
+              <p class="blog-desc">
+                ทุเรียนไม่ได้มีแค่รสชาติที่อร่อยและแคลอรี่ที่สูงเท่านั้น แต่ยังเต็มไปด้วยสารต้านอนุมูลอิสระ โพแทสเซียม วิตามินซีสูง และกรดอะมิโนที่ช่วยสร้างความผ่อนคลาย มาทานทุเรียนอย่างถูกวิธีเพื่อสุขภาพที่ดีกันเถอะ
+              </p>
+              <a href="#" class="blog-link">อ่านเพิ่มเติม <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="blog-card bg-glass">
+            <div class="blog-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1610970881699-44a5587caaec?auto=format&fit=crop&w=600&q=80" alt="สวนทุเรียน">
+              <span class="blog-badge">สายพันธุ์ทุเรียน</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-title">เจาะลึก 5 สายพันธุ์ทุเรียนยอดฮิต ต่างกันอย่างไรในคำเดียว</h3>
+              <p class="blog-desc">
+                จากราชาตลอดกาลอย่างหมอนทอง สู่ก้านยาวสุดพรีเมียม ชะนีกลิ่นจัดจ้าน พวงมณีหวานฉ่ำสีเข้ม และหนามดำนำเข้ายอดฮิต มาเปรียบเทียบลักษณะเนื้อ สี กลิ่น และความเหมาะสม เพื่อเตรียมลิ้มลองแบบนักชิมตัวจริง
+              </p>
+              <a href="#" class="blog-link">อ่านเพิ่มเติม <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CUSTOMER REVIEWS SECTION
+         ========================================================================== -->
+    <section id="reviews" class="reviews-section">
+      <div class="container reviews-container">
+        <div class="section-header">
+          <span class="section-subtitle">ความประทับใจจากลูกค้า</span>
+          <h2 class="section-title">ความรู้สึกจากผู้ทานจริง ❤️</h2>
+          <p style="max-width: 600px; text-align: center; opacity: 0.8; margin-top: 10px;">
+            เสียงตอบรับและคะแนนความประทับใจจากลูกค้าทั่วประเทศที่ได้สัมผัสทุเรียนคัดสรรสุดพรีเมียมจากเรา
+          </p>
+        </div>
+
+        <div id="reviews-list-container" class="reviews-grid">
+          <!-- Dynamic reviews injected here by app.js -->
+        </div>
+
+        <!-- Add Interactive Review Form -->
+        <div class="add-review-box bg-glass">
+          <h3 class="add-review-title">ร่วมแบ่งปันความอร่อยของคุณ ⭐️</h3>
+          <form id="add-review-form" style="display: flex; flex-direction: column; gap: 16px;">
+            <div class="rating-select" id="star-rating-selector">
+              <span class="fa-solid fa-star" data-rating="1"></span>
+              <span class="fa-solid fa-star" data-rating="2"></span>
+              <span class="fa-solid fa-star" data-rating="3"></span>
+              <span class="fa-solid fa-star" data-rating="4"></span>
+              <span class="fa-solid fa-star" data-rating="5"></span>
+            </div>
+            
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="review-name" class="form-label">ชื่อของคุณ</label>
+                <input type="text" id="review-name" class="form-input" placeholder="เช่น คุณสมศักดิ์" required>
+              </div>
+              <div class="form-group">
+                <label for="review-location" class="form-label">จังหวัด / แหล่งสั่งซื้อ</label>
+                <input type="text" id="review-location" class="form-input" placeholder="เช่น กรุงเทพฯ" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="review-text" class="form-label">ความประทับใจของคุณ</label>
+              <textarea id="review-text" class="form-input" rows="3" placeholder="เขียนรีวิวของคุณที่นี่ เช่น เนื้อแห้งเนียนดีมาก รสชาติหวานมัน อร่อยสุดๆ..." style="resize: vertical;" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-primary" style="justify-content: center; margin-top: 10px;">
+              <i class="fa-solid fa-paper-plane"></i> ส่งคำรีวิว
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       SHOPPING CART SIDEBAR
+       ========================================================================== -->
+  <aside id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3 class="cart-title">
+        <i class="fa-solid fa-bag-shopping text-gold"></i> ตะกร้าสินค้าของคุณ
+      </h3>
+      <button id="cart-close-btn" class="cart-close-btn" aria-label="ปิดตะกร้าสินค้า">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Live Cart Items List -->
+    <div id="cart-items-list-container" class="cart-items-list">
+      <!-- Dynamic cart items will be injected by app.js -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span class="cart-total-label">ยอดรวมสุทธิ:</span>
+        <span id="cart-subtotal-price" class="cart-total-value">฿0.00</span>
+      </div>
+      <button id="checkout-start-btn" class="btn-primary checkout-btn" disabled>
+        <i class="fa-solid fa-credit-card"></i> ไปที่หน้าชำระเงิน
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       PRODUCT CUSTOMIZATION MODAL (RIPENESS / WEIGHT)
+       ========================================================================== -->
+  <div id="custom-modal-container" class="custom-modal">
+    <div class="modal-backdrop" id="modal-backdrop-close"></div>
+    <div class="modal-content bg-glass">
+      <button class="modal-close" id="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-left">
+        <img id="custom-modal-img" src="assets/images/monthong.png" alt="ทุเรียนปรับแต่ง" class="modal-preview-image">
+        <div style="text-align: center;">
+          <h3 id="custom-modal-durian-title" style="font-size: 1.5rem;">หมอนทอง</h3>
+          <p id="custom-modal-price-unit" style="opacity: 0.7; font-size: 0.9rem; margin-top: 4px;">ราคา ฿390 / กก.</p>
+        </div>
+      </div>
+      
+      <div class="modal-right">
+        <h2 class="modal-title" style="display: none;">ปรับแต่งสินค้า</h2>
+        
+        <!-- Customize Ripeness -->
+        <div>
+          <h3 class="custom-section-title"><i class="fa-solid fa-cookie-bite"></i> เลือกระดับความสุกของเนื้อ:</h3>
+          <div class="ripeness-options" id="ripeness-option-group">
+            <button class="ripeness-btn selected" data-ripeness="crispy-soft">
+              <span class="ripeness-name">กรอบนอกนุ่มใน</span>
+              <span class="ripeness-note">เคี้ยวมันสุดฟิน</span>
+            </button>
+            <button class="ripeness-btn" data-ripeness="perfect-soft">
+              <span class="ripeness-name">นุ่มพอดี</span>
+              <span class="ripeness-note">หวานมันนวลเนียน</span>
+            </button>
+            <button class="ripeness-btn" data-ripeness="creamy-rich">
+              <span class="ripeness-name">เนื้อครีมมี่</span>
+              <span class="ripeness-note">นุ่มละมุน ละลายลิ้น</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Customize Weight Selection -->
+        <div>
+          <h3 class="custom-section-title"><i class="fa-solid fa-weight-hanging"></i> เลือกน้ำหนักผลทุเรียน:</h3>
+          <div class="weight-selector" id="weight-option-group">
+            <button class="weight-btn" data-weight="1.5">1.5</button>
+            <button class="weight-btn selected" data-weight="2.0">2.0</button>
+            <button class="weight-btn" data-weight="2.5">2.5</button>
+            <button class="weight-btn" data-weight="3.0">3.0</button>
+            <button class="weight-btn" data-weight="3.5">3.5</button>
+          </div>
+          <p style="font-size: 0.75rem; opacity: 0.5; margin-top: 6px;">* กิโลกรัมต่อผลโดยประมาณ (ชั่งน้ำหนักรวมเปลือกแกะเนื้อสดใหม่)</p>
+        </div>
+
+        <!-- Quantity Selection -->
+        <div>
+          <h3 class="custom-section-title"><i class="fa-solid fa-calculator"></i> เลือกจำนวน:</h3>
+          <div class="qty-wrapper">
+            <div class="qty-control">
+              <button class="qty-btn" id="custom-qty-minus"><i class="fa-solid fa-minus"></i></button>
+              <span class="qty-val" id="custom-qty-val">1</span>
+              <button class="qty-btn" id="custom-qty-plus"><i class="fa-solid fa-plus"></i></button>
+            </div>
+            <span style="font-size: 0.85rem; opacity: 0.7;">ผล</span>
+          </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+          <div class="product-price-wrapper">
+            <span class="price-unit">ราคารวมของผลนี้:</span>
+            <span class="modal-total-price" id="custom-modal-total-price">฿780.00</span>
+          </div>
+          <button class="btn-primary" id="confirm-add-cart-btn" style="padding: 14px 28px;">
+            <i class="fa-solid fa-cart-plus"></i> เพิ่มลงตะกร้าสินค้า
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       CHECKOUT MODAL
+       ========================================================================== -->
+  <div id="checkout-modal-container" class="checkout-modal">
+    <div class="modal-backdrop" id="checkout-backdrop-close"></div>
+    <div class="checkout-content bg-glass">
+      <button class="modal-close" id="checkout-close-btn"><i class="fa-solid fa-xmark"></i></button>
+      
+      <!-- Checkout Form View -->
+      <div id="checkout-main-view" style="display: contents;">
+        <div class="checkout-form">
+          <h2 style="font-size: 1.8rem; color: var(--color-white); margin-bottom: 10px;">ข้อมูลผู้จัดส่งและการชำระเงิน</h2>
+          <form id="delivery-info-form">
+            <div class="form-group" style="margin-bottom: 16px;">
+              <label for="shipping-name" class="form-label">ชื่อ-นามสกุล ผู้รับ</label>
+              <input type="text" id="shipping-name" class="form-input" placeholder="กรอกชื่อ-นามสกุลจริง" required>
+            </div>
+            
+            <div class="form-group-row" style="margin-bottom: 16px;">
+              <div class="form-group">
+                <label for="shipping-phone" class="form-label">เบอร์โทรศัพท์ติดต่อ</label>
+                <input type="tel" id="shipping-phone" class="form-input" placeholder="เช่น 0891234567" required pattern="[0-9]{9,10}">
+              </div>
+              <div class="form-group">
+                <label for="shipping-email" class="form-label">อีเมล (ถ้ามี)</label>
+                <input type="email" id="shipping-email" class="form-input" placeholder="yourname@gmail.com">
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 16px;">
+              <label for="shipping-address" class="form-label">ที่อยู่จัดส่งโดยละเอียด</label>
+              <textarea id="shipping-address" class="form-input" rows="3" placeholder="บ้านเลขที่, ถนน, แขวง/ตำบล, เขต/อำเภอ, จังหวัด, รหัสไปรษณีย์" style="resize: vertical;" required></textarea>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 24px;">
+              <label class="form-label">ช่องทางการชำระเงิน</label>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                <label style="border: 1px solid var(--color-glass-border); padding: 12px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 10px; cursor: pointer; transition: var(--transition-fast);" class="payment-option-label active">
+                  <input type="radio" name="payment-method" value="promptpay" checked style="accent-color: var(--color-gold);">
+                  <i class="fa-solid fa-qrcode text-gold"></i>
+                  <span style="font-size: 0.9rem;">สแกนจ่ายพร้อมเพย์ (แนะนำ)</span>
+                </label>
+                <label style="border: 1px solid var(--color-glass-border); padding: 12px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 10px; cursor: pointer; transition: var(--transition-fast);" class="payment-option-label">
+                  <input type="radio" name="payment-method" value="cod" style="accent-color: var(--color-gold);">
+                  <i class="fa-solid fa-truck-ramp-box"></i>
+                  <span style="font-size: 0.9rem;">ชำระเงินปลายทาง (COD)</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 14px 28px;">
+              <i class="fa-solid fa-shield-heart"></i> ยืนยันการสั่งซื้อทุเรียนพรีเมียม
+            </button>
+          </form>
+        </div>
+
+        <div class="checkout-summary-box">
+          <h3 class="custom-section-title"><i class="fa-solid fa-clipboard-list"></i> สรุปรายการคำสั่งซื้อ:</h3>
+          <div id="checkout-summary-items" class="summary-items-list">
+            <!-- Dynamic checkout summary list will be injected here -->
+          </div>
+          
+          <div style="border-top: 1px solid var(--color-glass-border); padding-top: 16px; display: flex; flex-direction: column; gap: 10px;">
+            <div class="receipt-row" style="font-size: 0.85rem; opacity: 0.7;">
+              <span>ยอดรวมทุเรียน:</span>
+              <span id="checkout-sum-total">฿0.00</span>
+            </div>
+            <div class="receipt-row" style="font-size: 0.85rem; opacity: 0.7;">
+              <span>ค่าจัดส่งควบคุมอุณหภูมิ:</span>
+              <span id="checkout-delivery-fee">฿0.00</span>
+            </div>
+            <div class="receipt-row" style="font-size: 1.2rem; font-weight: 700; color: var(--color-gold-light);">
+              <span>ยอดรวมชำระจริง:</span>
+              <span id="checkout-grand-total">฿0.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Success / Printable Receipt View -->
+      <div id="order-success-view" class="order-success-view">
+        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <h2 style="font-size: 2rem; color: var(--color-gold);">สั่งซื้อทุเรียนสำเร็จเรียบร้อย!</h2>
+        <p style="opacity: 0.8; max-width: 500px;">
+          ขอบคุณที่ไว้วางใจให้เราบริการความอร่อย ทุเรียนของคุณจะจัดส่งด่วนพิเศษแบบควบคุมความเย็นเพื่อความสดใหม่สูงสุด ท่านสามารถเก็บบันทึกใบเสร็จด้านล่างเพื่ออ้างอิงสถานะการสั่งซื้อ
+        </p>
+        
+        <!-- Generated Professional Receipt -->
+        <div class="receipt-box" id="generated-receipt-receipt">
+          <!-- Injected dynamically by app.js -->
+        </div>
+
+        <div class="result-actions" style="margin-top: 16px;">
+          <button class="btn-primary" id="receipt-print-btn">
+            <i class="fa-solid fa-print"></i> พิมพ์ใบเสร็จ
+          </button>
+          <button class="btn-secondary" id="checkout-success-close-btn">
+            <i class="fa-solid fa-house"></i> กลับสู่หน้าหลัก
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#" class="footer-logo">
+          <i class="fa-solid fa-crown text-gold"></i> DURIAN<span class="text-gold">ROYALE</span>
+        </a>
+        <p class="footer-desc">
+          ผู้นำเข้าและผู้จัดจำหน่ายทุเรียนไทยสายพันธุ์พรีเมียมเกรดส่งออก คัดสรรทุกเม็ดด้วยความรักและประสบการณ์ เพื่อประสบการณ์การทานที่ดีที่สุดของคุณ
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon-btn" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+          <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">ลิงก์เมนู</h4>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link">หน้าแรก</a></li>
+          <li><a href="#catalog" class="footer-link">ทุเรียนพรีเมียมของเรา</a></li>
+          <li><a href="#quiz" class="footer-link">ทำแบบทดสอบหาทุเรียน</a></li>
+          <li><a href="#knowledge" class="footer-link">บล็อก & บทความ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">ข้อมูลการรับประกัน</h4>
+        <ul class="footer-links" style="font-size: 0.9rem; opacity: 0.7;">
+          <li><i class="fa-solid fa-circle-check text-gold"></i> เคลมเนื้อทันทีหากทุเรียนเสีย/แฉะ</li>
+          <li><i class="fa-solid fa-circle-check text-gold"></i> ตรวจสอบระดับน้ำหนักเนื้อตรงเป๊ะ</li>
+          <li><i class="fa-solid fa-circle-check text-gold"></i> บรรจุภัณฑ์สุญญากาศไร้กลิ่นรบกวน</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">ติดต่อเรา</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot text-gold"></i>
+          <span>123 ถ.สุขุมวิท, คลองเตย, กรุงเทพมหานคร 10110</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone text-gold"></i>
+          <span>02-123-4567, 089-123-4567</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope text-gold"></i>
+          <span>support@durianroyale.com</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Durian Royale Co., Ltd. สงวนลิขสิทธิ์ทั้งหมด.</p>
+      <p>ออกแบบและพัฒนาด้วยความประณีตระดับพรีเมียม 🌟</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
