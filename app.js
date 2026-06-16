@@ -135,6 +135,8 @@ let selectedReviewRating = 5;
 const elements = {
   header: document.getElementById('main-header'),
   cartToggleBtn: document.getElementById('cart-toggle-btn'),
+  menuToggleBtn: document.getElementById('menu-toggle-btn'),
+  navMenu: document.querySelector('.nav-menu'),
   cartSidebar: document.getElementById('cart-sidebar'),
   cartCloseBtn: document.getElementById('cart-close-btn'),
   cartBadgeCount: document.getElementById('cart-badge-count'),
@@ -221,6 +223,42 @@ function registerGlobalListeners() {
       elements.header.classList.remove('scrolled');
     }
   });
+
+  // Mobile Menu toggling
+  if (elements.menuToggleBtn && elements.navMenu) {
+    elements.menuToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      elements.navMenu.classList.toggle('active');
+      const icon = elements.menuToggleBtn.querySelector('i');
+      if (icon) {
+        if (elements.navMenu.classList.contains('active')) {
+          icon.className = 'fa-solid fa-xmark';
+        } else {
+          icon.className = 'fa-solid fa-bars';
+        }
+      }
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (elements.navMenu.classList.contains('active')) {
+        if (!elements.navMenu.contains(e.target) && !elements.menuToggleBtn.contains(e.target)) {
+          elements.navMenu.classList.remove('active');
+          const icon = elements.menuToggleBtn.querySelector('i');
+          if (icon) icon.className = 'fa-solid fa-bars';
+        }
+      }
+    });
+
+    // Close menu when clicking a link
+    elements.navMenu.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        elements.navMenu.classList.remove('active');
+        const icon = elements.menuToggleBtn.querySelector('i');
+        if (icon) icon.className = 'fa-solid fa-bars';
+      });
+    });
+  }
 
   // Cart Sidebar toggling
   elements.cartToggleBtn.addEventListener('click', () => {

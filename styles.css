@@ -293,6 +293,24 @@ header.scrolled {
   transition: var(--transition-fast);
 }
 
+.menu-toggle-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--color-cream);
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 8px;
+  transition: var(--transition-fast);
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-toggle-btn:hover {
+  color: var(--color-gold);
+  transform: scale(1.1);
+}
+
 /* ==========================================================================
    HERO SECTION
    ========================================================================== */
@@ -2032,5 +2050,146 @@ footer {
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUTS FOR HEADER AND HERO (MOBILE FIRST ADJUSTMENTS)
+   ========================================================================== */
+@media (max-width: 992px) {
+  /* Header & Navigation */
+  .menu-toggle-btn {
+    display: flex;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(10, 47, 29, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    padding: 24px;
+    gap: 20px;
+    border-bottom: 1px solid var(--color-glass-border);
+    box-shadow: var(--shadow-lg);
+    z-index: 999;
+  }
+
+  .nav-menu.active {
+    display: flex;
+    animation: slideFadeIn 0.3s ease-out;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
+    padding: 10px 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Hero Section */
+  .hero {
+    min-height: auto;
+    padding-top: 120px;
+    padding-bottom: 60px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-content {
+    align-items: center;
+    gap: 20px;
+  }
+
+  .hero-tagline {
+    align-self: center;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+    line-height: 1.3;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+    margin: 0 auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero-actions a {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+  }
+
+  .stat-value {
+    font-size: 1.8rem;
+  }
+
+  .hero-image-wrapper {
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero-badge-card {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: -10px;
+    animation: hoverFloatMobile 4s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes hoverFloatMobile {
+  0% { transform: translateX(50%) translateY(0px); }
+  100% { transform: translateX(50%) translateY(-10px); }
+}
+
+@media (max-width: 768px) {
+  /* General padding adjustments for mobile */
+  section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .quiz-container {
+    padding: 24px 20px;
+  }
+
+  .quiz-question {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ripeness-options {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .weight-selector {
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
